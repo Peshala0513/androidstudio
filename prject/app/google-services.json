@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "227282997002",
+    "project_id": "naturenest-7bd3e",
+    "storage_bucket": "naturenest-7bd3e.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:227282997002:android:9f31d1015406fdff1834f3",
+        "android_client_info": {
+          "package_name": "com.example.naturenest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAR9kbTGZm9ePHBqaJy6NpgKsdDBXZUeSw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

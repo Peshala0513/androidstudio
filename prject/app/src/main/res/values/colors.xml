@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="Textbg">#8E8E8E</color>
+    <color name="TextbgNo">#717070</color>
+
+    <color name="cat_bg">#F0F0F0</color>
+    <color name="cat_txt">#7E7E7E</color>
+
+
+    <color name="AshButton">#F5F9FC</color>Z
+
+    <color name="grayboader">#252525</color>
+
+    <color name="lightgreen">#498553</color>
+    <color name="darkgreen">#007F02</color>
+
+
+    <color name="tabgreen">#8FD1A5</color>
+
+
+</resources>
